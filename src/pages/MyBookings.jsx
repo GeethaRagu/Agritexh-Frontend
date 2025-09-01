@@ -54,7 +54,7 @@ const MyBookings = () => {
           </div>
         )}
       </main>
-      <Footer />
+     
     </div>
   )
 }

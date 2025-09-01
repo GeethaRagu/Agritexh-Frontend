@@ -86,7 +86,7 @@ const AddResource = () => {
           <button className="inline-flex items-center rounded-lg bg-green-600 px-4 py-2 text-white hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-600" type="submit">Save</button>
         </form>
       </main>
-      <Footer />
+    
     </div>
   )
 }

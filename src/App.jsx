@@ -7,6 +7,7 @@ import AddResource from "./pages/AddResource";
 import Bookings from "./pages/Bookings";
 import MyBookings from "./pages/MyBookings";
 import Login from "./pages/Login";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/my-bookings" element={<MyBookings />} />
           <Route path="/login" element={<Login />} />
         </Routes>
+        <Footer />
       </div>
     </BrowserRouter>
   );

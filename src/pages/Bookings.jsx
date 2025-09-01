@@ -72,7 +72,7 @@ const Bookings = () => {
           </div>
         )}
       </main>
-      <Footer />
+ 
     </div>
   )
 }
